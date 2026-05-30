@@ -5,8 +5,7 @@ type: "Undergraduate course"
 permalink: /teaching/bme3104/
 link: https://www.cityu.edu.hk/catalogue/ug/current/course/BME3104.htm
 venue: "Biorobotics Laboratory, 16E Montery Plaza"
-date: ""
-semester: semester A, 2023/2024
+semester: "semester A, 2023/2024"
 location: "Hong Kong, China"
 ---
 
