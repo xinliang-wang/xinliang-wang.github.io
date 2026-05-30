@@ -1,20 +1,23 @@
 ---
-title: "Teaching experience 2"
+title: "BME3104 Robotic Technology in Healthcare"
 collection: teaching
-type: "Workshop"
-permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+type: "Undergraduate course"
+permalink: https://www.cityu.edu.hk/catalogue/ug/current/course/BME3104.htm
+venue: "Biorobotics Laboratory, 16E Montery Plaza"
+semester: semester A,2023/2024
+location: "Hong Kong, Country"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
+Teleoperation of Millirobots in A Stomach Phantom
 
-Heading 1
+magnetic manipulation principle on millirobots
 ======
 
-Heading 2
+robotic inverse kinematics 
 ======
 
-Heading 3
+usage of a 6 DoF robotic arm
+======
+
+navigation magnetic millirobots in phantoms
 ======
