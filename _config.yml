@@ -26,7 +26,7 @@ author:
   avatar           : "profile-720x720.png"
   name             : "WANG Xinliang"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "Ph.D. Candidate in Biomedical Engineering, focusing on medical robotics, magnetic manipulation, sensing, and minimally invasive surgery technologies."
   location         : "Hong Kong" # City, Country
   employer         : "City University of Hong Kong" # Your current employer or position
   uri              : # URL
@@ -224,10 +224,10 @@ collections:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
@@ -258,8 +258,8 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
+      share: false
+      comments: false
   # _publications
   - scope:
       path: ""
